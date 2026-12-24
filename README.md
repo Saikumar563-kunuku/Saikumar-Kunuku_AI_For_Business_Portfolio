@@ -29,4 +29,4 @@ I utilized generative AI as a supplementary learning tool to understand challeng
 
 ## Link to the Project Notebooks<br>
 
-[View My Machine Learning Project Collection](https://drive.google.com/drive/folders/1PW8qZnSK6Nbq9yKUeZiCLAkoTVkA-dGF?usp=drive_link)
+[View My Machine Learning Project Collection](https://drive.google.com/drive/folders/1PW8qZnSK6Nbq9yKUeZiCLAkoTVkA-dGF?usp=sharing)
